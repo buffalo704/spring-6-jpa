@@ -15,7 +15,7 @@ public class Publisher {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
-    private String name;
+    private String publisherName;
     private String address;
     private String city;
     private String state;
@@ -30,11 +30,11 @@ public class Publisher {
     public void setId(Long id) {
         this.id = id;
     }
-    public String getName() {
-        return name;
+    public String getPublisherName() {
+        return publisherName;
     }
-    public void setName(String name) {
-        this.name = name;
+    public void setPublisherName(String publisherName) {
+        this.publisherName = publisherName;
     }
     public String getAddress() {
         return address;
@@ -63,7 +63,7 @@ public class Publisher {
 
     @Override
     public String toString() {
-        return "Publisher [id=" + id + ", name=" + name + ", address=" + address + ", city=" + city + ", state=" + state
+        return "Publisher [id=" + id + ", publisherName=" + publisherName + ", address=" + address + ", city=" + city + ", state=" + state
                 + ", zip=" + zip + "]";
     }
 

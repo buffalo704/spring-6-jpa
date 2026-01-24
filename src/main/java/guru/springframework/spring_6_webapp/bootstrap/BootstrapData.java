@@ -53,11 +53,13 @@ public class BootstrapData implements CommandLineRunner {
         
         ericSaved.getBooks().add(dddSaved);
         rodSaved.getBooks().add(noEJBSaved);
+        dddSaved.getAuthors().add(ericSaved);
+        noEJBSaved.getAuthors().add(rodSaved);
 
         Publisher publisher = new Publisher();
         publisher.setAddress("123 Main St");
         publisher.setCity("Springfield");
-        publisher.setName("SFG Publishing");
+        publisher.setPublisherName("SFG Publishing");
         publisher.setState("IL");
         publisher.setZip("62704");
         Publisher publisherSaved = publisherRepository.save(publisher);
